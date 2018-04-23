@@ -1,4 +1,4 @@
-# Investec Trust (Guernsey) Limited and another (Appellants) v Rawlinson and Hunter Trustees SA and another (Respondents) (Guernsey)
+# Investec Trust (Guernsey) Limited and another (Appellants) v Rawlinson and Hunter Trustees SA and another (Respondents)
 
 Easter Term 
 [2018] UKPC 7 
