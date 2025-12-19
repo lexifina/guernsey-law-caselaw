@@ -1,0 +1,1 @@
+Built by Lexifina's ggcaselaw scripts: fetch_jcpc.py reads jcpc.uk's sitemap and keeps the cases whose jurisdiction is Guernsey (judgment PDF text layer); build.py keeps the best copy of each decision, leaves out protected cases and writes one file and one commit per decision in decision-date order.
